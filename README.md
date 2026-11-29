@@ -3,7 +3,7 @@
 A free, offline registry for emergency general surgery programs. One HTML file, no network connections.
 
 - **Page and guide:** [egsminute.com/registry](https://www.egsminute.com/registry)
-- **Live demo (300 fake patients):** [nycom99.github.io/smart-egs-registry/demo/](https://nycom99.github.io/smart-egs-registry/demo/)
+- **Live demo (300 sample patients):** [nycom99.github.io/smart-egs-registry/demo/](https://nycom99.github.io/smart-egs-registry/demo/)
 - **Download:** [Smart-EGS-Registry-v4.0.zip](https://github.com/nycom99/smart-egs-registry/releases/download/v4.0/Smart-EGS-Registry-v4.0.zip) (ZIP, 267 KB)
 - **License:** [Creative Commons BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). Free to use and change for your own program: credit The EGS Minute, and do not sell it.
 
@@ -43,7 +43,7 @@ All three screenshots show demo data. No real patient appears in them.
 | File | What it is |
 |---|---|
 | `src/egs_registry_v4.html` | The registry, for real cases after your hospital approves it |
-| `src/egs_registry_v4_DEMO_300_patients.html` | A practice copy with 300 fake patients |
+| `src/egs_registry_v4_DEMO_300_patients.html` | A practice copy with 300 sample patients |
 | `docs/Smart-EGS-Registry-User-Manual.pdf` | Step-by-step manual, data dictionary and report definitions |
 | `docs/Smart-EGS-Registry-IT-Privacy-Review.pdf` | One page for your IT and privacy offices |
 | `docs/IT-request-email.txt` | An email you can send to ask for approval |

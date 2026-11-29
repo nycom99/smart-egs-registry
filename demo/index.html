@@ -105,7 +105,7 @@ h2 .qbtn,h3 .qbtn{width:24px;height:24px}
   <button id="btnHelp" type="button" class="sec">? Help</button>
  </div>
 </header>
-<div style="background:#a51d1d;color:#fff;padding:8px 18px;font-weight:700;display:flex;gap:12px;align-items:center;flex-wrap:wrap">LIVE DEMO: 300 fake patients. Do not enter real patient information. Nothing you type leaves your browser. Get the real registry at egsminute.com/registry <button type="button" id="btnResetDemo" style="background:#fff;color:#a51d1d;padding:5px 10px">Reset demo data</button></div>
+<div style="background:#a51d1d;color:#fff;padding:8px 18px;font-weight:700;display:flex;gap:12px;align-items:center;flex-wrap:wrap">LIVE DEMO: 300 sample patients. Do not enter real patient information. Nothing you type leaves your browser. Get the real registry at egsminute.com/registry <button type="button" id="btnResetDemo" style="background:#fff;color:#a51d1d;padding:5px 10px">Reset demo data</button></div>
 <div id="banner" class="hide"></div>
 <nav>
  <button class="tab on" data-p="enter">1. Enter / Update</button>
@@ -1185,7 +1185,7 @@ function seedDemo() {
 }
 async function firstRun() {
   seedDemo(); refresh(); fresh(); await saveLocal(); renderAll();
-  await tell('Demo loaded', '<p><b>300 fake patients</b> (June to November 2026) are loaded, entered on computer Z. Try:</p><ul><li><b>3. Reports</b>: Last 7 days, Last month, the Arrival filter, then Print / Save as PDF.</li><li><b>2. Case Log</b>: search, open and update a case.</li><li><b>4. Needs Closeout</b>: open records discharged more than 30 days ago.</li><li><b>1. Enter / Update</b>: add a new case (it becomes EGS-Z-301).</li><li><b>5. Settings</b>: edit the EMS and referring-hospital lists.</li></ul><p><b>Reset demo data</b> in the red bar puts everything back to the original 300.</p>');
+  await tell('Demo loaded', '<p><b>300 sample patients</b> (June to November 2026) are loaded, entered on computer Z. Try:</p><ul><li><b>3. Reports</b>: Last 7 days, Last month, the Arrival filter, then Print / Save as PDF.</li><li><b>2. Case Log</b>: search, open and update a case.</li><li><b>4. Needs Closeout</b>: open records discharged more than 30 days ago.</li><li><b>1. Enter / Update</b>: add a new case (it becomes EGS-Z-301).</li><li><b>5. Settings</b>: edit the EMS and referring-hospital lists.</li></ul><p><b>Reset demo data</b> in the red bar puts everything back to the original 300.</p>');
 }
 async function startup() {
   try { if (navigator.storage?.persist) await navigator.storage.persist(); } catch {}
@@ -1236,7 +1236,7 @@ $('phiTag').textContent = PHI_LABEL;
 document.querySelector('[data-webhide]').closest('.card').style.display = 'none';
 window.onbeforeunload = null;
 $('btnResetDemo').onclick = async () => {
-  if (!(await ask('Reset demo data?', '<p>This puts back the original 300 fake patients and erases any changes made in this demo.</p>', [{label: 'Cancel', value: false, cls: 'sec'}, {label: 'Reset', value: true, cls: 'danger'}]))) return;
+  if (!(await ask('Reset demo data?', '<p>This puts back the original 300 sample patients and erases any changes made in this demo.</p>', [{label: 'Cancel', value: false, cls: 'sec'}, {label: 'Reset', value: true, cls: 'danger'}]))) return;
   seedDemo(); refresh(); fresh(); await saveLocal(); renderAll(); tab('summary');
 };
 function shortcutTarget() {
