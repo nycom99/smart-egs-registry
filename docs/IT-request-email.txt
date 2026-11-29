@@ -1,0 +1,26 @@
+Subject: Request to approve a free, offline registry for our emergency general surgery program
+
+Hello,
+
+Our emergency general surgery (EGS) program would like to start tracking case volume, timing and 30-day outcomes with the Smart EGS Registry, a free tool from The EGS Minute (egsminute.com/registry).
+
+What it is:
+- One HTML file that runs in Microsoft Edge or Google Chrome. No installation, no server, no account.
+- It cannot connect to the internet. Its built-in security policy blocks every network request.
+- It stores a limited data set (age, dates and times, diagnoses, procedures, outcomes). No names, MRNs, birth dates or free text.
+- Every change saves to an Excel file in a network folder we choose, with automatic daily backups.
+
+What we are asking for:
+1. Approval to run this local HTML file in Edge or Chrome on our EGS team workstations.
+2. A network folder, backed up and limited to the EGS team, for the program file and its data.
+3. Permission for users to let the browser save to that one folder (the browser's File System Access feature).
+
+The attached IT and Privacy Review Sheet explains how the file works, what it stores, and how to verify it. The full source code and every release are public at github.com/nycom99/smart-egs-registry.
+
+Could you let me know whether this is approved, which folder we should use, and whether Privacy needs anything else from us?
+
+Thank you,
+
+[Your name]
+[Your title], Emergency General Surgery
+[Phone or extension]

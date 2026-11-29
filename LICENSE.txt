@@ -1,0 +1,13 @@
+Smart EGS Registry
+Copyright (c) 2026 RC Surgical Consulting
+
+This work is licensed under the Creative Commons Attribution-NonCommercial 4.0
+International License (CC BY-NC 4.0).
+
+You may use, share and adapt it for your own program, with credit to The EGS Minute
+(egsminute.com), and not for commercial purposes.
+
+Full license: https://creativecommons.org/licenses/by-nc/4.0/legalcode
+
+The work is provided as-is, without warranty of any kind. See Section 5 of the license
+(Disclaimer of Warranties and Limitation of Liability).

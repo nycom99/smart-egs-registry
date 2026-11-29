@@ -1,0 +1,2 @@
+# Release ZIPs are attached to GitHub releases, never committed.
+*.zip
